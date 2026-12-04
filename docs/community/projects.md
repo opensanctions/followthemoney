@@ -15,3 +15,4 @@ Data exploration projects that make use off the FollowTheMoney stack described a
 - [CORRECTIV Court Donations](https://spendengerichte.correctiv.org) – Who receives court donations in germany?
 - [YouControl.World](https://youcontrol.world/data-coverage) – KYB commercial platform based on Aleph
 - [reveng.ee](https://reveng.ee/) – Activist portal from Ukraine, lots of searchable Russian data.
+- [Latent Trace](https://latentrace.org) – An open-source nonprofit initiative providing pro bono AI and OSINT capabilities to investigative newsrooms, with FollowTheMoney underpinning its investigative ontology.
