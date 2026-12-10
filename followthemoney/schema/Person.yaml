@@ -123,3 +123,11 @@ Person:
     spokenLanguage:
       label: Spoken language
       type: language
+    pepRegimeId:
+      # Codes for the PEP regimes (e.g. EU-AMLR) under which the person is exposed,
+      # issued by OpenSanctions.
+      label: "PEP regime ID"
+      type: identifier
+      maxLength: 255
+      hidden: true
+      matchable: false
