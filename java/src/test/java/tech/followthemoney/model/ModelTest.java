@@ -34,6 +34,11 @@ public class ModelTest {
         assertNotNull(type);
         assertEquals("name", type.getName());
         assertEquals(true, type.isName());
+        assertTrue(type.getRisks().isEmpty());
+
+        PropertyType topic = model.getType(PropertyType.TOPIC);
+        assertTrue(topic.isRisk("sanction"));
+        assertFalse(topic.isRisk("asset.frozen"));
 
         // Test getting a known property
         Property property = person.getProperty("name");

@@ -8,6 +8,7 @@ export interface IPropertyTypeDatum {
   matchable?: boolean,
   pivot?: boolean,
   values?: { [name: string]: string }
+  risks?: string[]
 }
 
 /**
@@ -27,6 +28,7 @@ export class PropertyType {
   public matchable: boolean
   public pivot: boolean
   public values: Map<string, string>
+  public risks: Set<string>
   public isEntity: boolean
 
   constructor(name: string, data: IPropertyTypeDatum) {
@@ -41,6 +43,7 @@ export class PropertyType {
     this.pivot = !!data.pivot
     this.isEntity = name === PropertyType.ENTITY
     this.values = new Map<string, string>()
+    this.risks = new Set<string>(data.risks || [])
 
     if (data.values) {
       Object.entries(data.values).forEach(([value, label]) => {
@@ -54,6 +57,10 @@ export class PropertyType {
           return ''
       }
       return this.values.get(value) || value
+  }
+
+  isRisk(value: string): boolean {
+    return this.risks.has(value)
   }
 
   toString(): string {

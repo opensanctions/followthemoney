@@ -3,6 +3,8 @@ package tech.followthemoney.model;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
+import java.util.Set;
+import java.util.stream.Collectors;
 
 import com.fasterxml.jackson.databind.JsonNode;
 
@@ -23,14 +25,20 @@ public class PropertyType {
     private final boolean matchable;
     private final boolean pivot;
     private final Optional<Map<String, String>> values;
+    private final Set<String> risks;
     private final boolean enumType;
 
     public static String ENTITY = "entity".intern();
     public static String NAME = "name".intern();
     public static String COUNTRY = "country".intern();
     public static String IDENTIFIER = "identifier".intern();
+    public static String TOPIC = "topic".intern();
 
     public PropertyType(String name, String label, String plural, String description, Optional<String> group, int maxLength, boolean matchable, boolean pivot, Optional<Map<String, String>> values) {
+        this(name, label, plural, description, group, maxLength, matchable, pivot, values, Set.of());
+    }
+
+    public PropertyType(String name, String label, String plural, String description, Optional<String> group, int maxLength, boolean matchable, boolean pivot, Optional<Map<String, String>> values, Set<String> risks) {
         if (name == null) {
             throw new IllegalArgumentException("Property type name cannot be null");
         }
@@ -44,6 +52,7 @@ public class PropertyType {
         this.pivot = pivot;
         this.values = values;
         this.values.ifPresent(v -> v.forEach((k, v1) -> k.intern()));
+        this.risks = risks.stream().map(String::intern).collect(Collectors.toUnmodifiableSet());
         this.enumType = this.values.isPresent() && !this.values.get().isEmpty();
     }
 
@@ -101,6 +110,17 @@ public class PropertyType {
         return values;
     }
 
+    public Set<String> getRisks() {
+        /*
+         * Values of this type that imply a counterparty risk; only populated for topics.
+         */
+        return risks;
+    }
+
+    public boolean isRisk(String value) {
+        return risks.contains(value);
+    }
+
     public boolean isEnum() {
         return enumType;
     }
@@ -136,6 +156,7 @@ public class PropertyType {
             node.get("maxLength").asInt(),
             node.has("matchable") ? node.get("matchable").asBoolean() : false,
             node.has("pivot") ? node.get("pivot").asBoolean() : false,
-            values);
+            values,
+            ModelHelper.getJsonStringSet(node, "risks"));
     }
 }
