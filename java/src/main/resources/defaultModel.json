@@ -4720,6 +4720,14 @@
           "reverse": "positionOccupancies",
           "type": "entity"
         },
+        "pepRuleId": {
+          "hidden": true,
+          "label": "PEP exposure rule ID",
+          "maxLength": 255,
+          "name": "pepRuleId",
+          "qname": "Occupancy:pepRuleId",
+          "type": "identifier"
+        },
         "periodEnd": {
           "description": "End date of the fixed office term. Unlike `endDate`, which tracks when an individual's mandate ends, `periodEnd` refers to the term itself and is the same for everyone holding the position during that period.",
           "label": "Period end",
@@ -4755,6 +4763,14 @@
           "range": "Position",
           "reverse": "occupancies",
           "type": "entity"
+        },
+        "role": {
+          "description": "A specific function the holder performs within the position, such as presiding officer or shadow minister. Sub-roles that are public functions in their own right are better modelled as a separate position.",
+          "label": "Role",
+          "maxLength": 1024,
+          "name": "role",
+          "qname": "Occupancy:role",
+          "type": "string"
         },
         "status": {
           "examples": [
@@ -5701,6 +5717,14 @@
           "qname": "Person:passportNumber",
           "type": "identifier"
         },
+        "pepRegimeId": {
+          "hidden": true,
+          "label": "PEP regime ID",
+          "maxLength": 255,
+          "name": "pepRegimeId",
+          "qname": "Person:pepRegimeId",
+          "type": "identifier"
+        },
         "political": {
           "label": "Political association",
           "maxLength": 1024,
@@ -5891,6 +5915,14 @@
           "range": "Organization",
           "reverse": "positions",
           "type": "entity"
+        },
+        "pepRuleId": {
+          "hidden": true,
+          "label": "PEP exposure rule ID",
+          "maxLength": 255,
+          "name": "pepRuleId",
+          "qname": "Position:pepRuleId",
+          "type": "identifier"
         },
         "subnationalArea": {
           "description": "The name or code of a subnational jurisdiction, only when the position is geographically limited. Prefer `Occupancy:constituency` where relevant.",

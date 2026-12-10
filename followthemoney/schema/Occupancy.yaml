@@ -69,6 +69,17 @@ Occupancy:
     politicalGroup:
       label: "Political group"
       description: "Caucus, faction or parliamentary group of the holder"
+    role:
+      label: "Role"
+      description: "A specific function the holder performs within the position, such as presiding officer or shadow minister. Sub-roles that are public functions in their own right are better modelled as a separate position."
+    pepRuleId:
+      # Codes for the PEP regime rules (e.g. EU-AMLR-MPS) that apply to this tenure,
+      # issued by OpenSanctions.
+      label: "PEP exposure rule ID"
+      type: identifier
+      maxLength: 255
+      hidden: true
+      matchable: false
     status:
       label: "Status"
       examples:

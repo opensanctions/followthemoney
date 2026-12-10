@@ -44,3 +44,11 @@ Position:
     numberOfSeats:
       label: Total number of seats
       type: number
+    pepRuleId:
+      # Codes for the PEP regime rules (e.g. EU-AMLR-MPS) that cover this position,
+      # issued by OpenSanctions.
+      label: "PEP exposure rule ID"
+      type: identifier
+      maxLength: 255
+      hidden: true
+      matchable: false
