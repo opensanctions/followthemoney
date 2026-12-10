@@ -8598,6 +8598,7 @@
         "crime.war": "War crimes",
         "debarment": "Debarred",
         "export.control": "Export controlled",
+        "export.control.control": "Export control affiliate",
         "export.control.linked": "Export control-linked",
         "export.risk": "Trade risk",
         "fin": "Financial services",
