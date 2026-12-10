@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-07 10:20-0500\n"
+"POT-Creation-Date: 2026-12-10 18:26+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2284,7 +2284,8 @@ msgid "Interest"
 msgstr ""
 
 #. Interest.properties.role.label
-#: followthemoney/schema/Interest.yaml
+#. Occupancy.properties.role.label
+#: followthemoney/schema/Interest.yaml followthemoney/schema/Occupancy.yaml
 msgid "Role"
 msgstr ""
 
@@ -3070,6 +3071,20 @@ msgstr ""
 msgid "Caucus, faction or parliamentary group of the holder"
 msgstr ""
 
+#. Occupancy.properties.role.description
+#: followthemoney/schema/Occupancy.yaml
+msgid ""
+"A specific function the holder performs within the position, such as "
+"presiding officer or shadow minister. Sub-roles that are public functions"
+" in their own right are better modelled as a separate position."
+msgstr ""
+
+#. Occupancy.properties.pepRuleId.label
+#. Position.properties.pepRuleId.label
+#: followthemoney/schema/Occupancy.yaml followthemoney/schema/Position.yaml
+msgid "PEP exposure rule ID"
+msgstr ""
+
 #. Organization.plural
 #: followthemoney/schema/Organization.yaml
 msgid "Organizations"
@@ -3576,6 +3591,11 @@ msgstr ""
 #. Person.properties.spokenLanguage.label
 #: followthemoney/schema/Person.yaml
 msgid "Spoken language"
+msgstr ""
+
+#. Person.properties.pepRegimeId.label
+#: followthemoney/schema/Person.yaml
+msgid "PEP regime ID"
 msgstr ""
 
 #. PlainText.label
@@ -5046,31 +5066,35 @@ msgstr ""
 msgid "Export controlled"
 msgstr ""
 
-#: followthemoney/types/topic.py:98
+#: followthemoney/types/topic.py:97
 msgid "Export control-linked"
 msgstr ""
 
 #: followthemoney/types/topic.py:99
-msgid "Trade risk"
+msgid "Export control affiliate"
 msgstr ""
 
 #: followthemoney/types/topic.py:100
-msgid "Investment risk"
+msgid "Trade risk"
 msgstr ""
 
 #: followthemoney/types/topic.py:101
-msgid "Investment ban"
+msgid "Investment risk"
 msgstr ""
 
 #: followthemoney/types/topic.py:102
-msgid "High-risk area"
+msgid "Investment ban"
 msgstr ""
 
 #: followthemoney/types/topic.py:103
-msgid "Debarred"
+msgid "High-risk area"
 msgstr ""
 
 #: followthemoney/types/topic.py:104
+msgid "Debarred"
+msgstr ""
+
+#: followthemoney/types/topic.py:105
 msgid "Person of interest"
 msgstr ""
 
