@@ -75,7 +75,7 @@ Occupancy:
     pepRuleId:
       # Codes for the PEP regime rules (e.g. EU-AMLR-MPS) that apply to this tenure,
       # issued by OpenSanctions.
-      label: "PEP rule ID"
+      label: "PEP exposure rule ID"
       type: identifier
       maxLength: 255
       hidden: true

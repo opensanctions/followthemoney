@@ -4722,7 +4722,7 @@
         },
         "pepRuleId": {
           "hidden": true,
-          "label": "PEP rule ID",
+          "label": "PEP exposure rule ID",
           "maxLength": 255,
           "name": "pepRuleId",
           "qname": "Occupancy:pepRuleId",
@@ -5915,6 +5915,14 @@
           "range": "Organization",
           "reverse": "positions",
           "type": "entity"
+        },
+        "pepRuleId": {
+          "hidden": true,
+          "label": "PEP exposure rule ID",
+          "maxLength": 255,
+          "name": "pepRuleId",
+          "qname": "Position:pepRuleId",
+          "type": "identifier"
         },
         "subnationalArea": {
           "description": "The name or code of a subnational jurisdiction, only when the position is geographically limited. Prefer `Occupancy:constituency` where relevant.",
