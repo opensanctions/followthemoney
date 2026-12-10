@@ -94,8 +94,9 @@ class TopicType(EnumType):
         "sanction.control": _("Sanction ownership or control"),
         "sanction.counter": _("Counter-sanctioned"),
         "export.control": _("Export controlled"),
-        # For BIS 50% rule:
         "export.control.linked": _("Export control-linked"),
+        # For BIS 50% rule:
+        "export.control.control": _("Export control affiliate"),
         "export.risk": _("Trade risk"),
         "invest.risk": _("Investment risk"),
         "invest.ban": _("Investment ban"),
@@ -117,6 +118,7 @@ class TopicType(EnumType):
         "crime",
         "debarment",
         "export.control",
+        "export.control.control",
         "export.control.linked",
         "export.risk",
         "geo.risk",
