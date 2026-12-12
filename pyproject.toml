@@ -24,7 +24,6 @@ classifiers = [
 ]
 requires-python = ">= 3.11"
 dependencies = [
-    "babel >= 2.14.0, < 3.0.0",
     "pyyaml >= 5.0.0, < 7.0.0",
     "banal >= 1.0.0, < 1.2.0",
     "rigour >= 2.6.2, < 3.0.0",
@@ -50,6 +49,7 @@ Issues = "https://github.com/opensanctions/followthemoney/issues"
 
 [project.optional-dependencies]
 dev = [
+    "babel >= 2.14.0, < 3.0.0",
     "bump-my-version",
     "build",
     "mypy",
