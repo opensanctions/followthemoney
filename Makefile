@@ -1,5 +1,5 @@
 dev:
-	pip install -q ".[dev]"
+	pip install -q -e ".[dev]"
 
 test:
 	pytest --cov=followthemoney --cov-report html --cov-report term
