@@ -51,8 +51,6 @@ Issues = "https://github.com/opensanctions/followthemoney/issues"
 [project.optional-dependencies]
 dev = [
     "bump-my-version",
-    "wheel>=0.29.0",
-    "twine",
     "build",
     "mypy",
     "pytest",
