@@ -1,7 +1,5 @@
 from typing import TYPE_CHECKING, ClassVar
 
-from babel.core import Locale
-
 from followthemoney.types.common import EnumType, EnumValues
 from followthemoney.util import defer as _
 from followthemoney.util import gettext
@@ -45,7 +43,7 @@ class GenderType(EnumType):
     matchable = False
     max_length = 16
 
-    def _locale_names(self, locale: Locale) -> EnumValues:
+    def _locale_names(self, locale: str) -> EnumValues:
         return {
             self.MALE: gettext("male"),
             self.FEMALE: gettext("female"),

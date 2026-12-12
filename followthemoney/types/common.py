@@ -3,7 +3,6 @@ from inspect import cleandoc
 from itertools import product
 from typing import TYPE_CHECKING, Any, TypedDict
 
-from babel.core import Locale
 from normality import stringify
 
 from followthemoney.util import const, get_locale, gettext, sanitize_text
@@ -286,10 +285,10 @@ class EnumType(PropertyType):
     of possible values, like languages and countries."""
 
     def __init__(self) -> None:
-        self._names: dict[Locale, EnumValues] = {}
+        self._names: dict[str, EnumValues] = {}
         self.codes = set(self.names.keys())
 
-    def _locale_names(self, locale: Locale) -> EnumValues:
+    def _locale_names(self, locale: str) -> EnumValues:
         return {}
 
     @property

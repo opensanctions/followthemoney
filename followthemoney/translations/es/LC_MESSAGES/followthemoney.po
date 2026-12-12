@@ -4325,3 +4325,295 @@ msgstr "URL"
 #: followthemoney/types/url.py:23
 msgid "URLs"
 msgstr "URL"
+
+#: followthemoney/types/language.py
+msgid "Afrikaans"
+msgstr "afrikáans"
+
+#: followthemoney/types/language.py
+msgid "Amharic"
+msgstr "amárico"
+
+#: followthemoney/types/language.py
+msgid "Arabic"
+msgstr "árabe"
+
+#: followthemoney/types/language.py
+msgid "Azerbaijani"
+msgstr "azerbaiyano"
+
+#: followthemoney/types/language.py
+msgid "Belarusian"
+msgstr "bielorruso"
+
+#: followthemoney/types/language.py
+msgid "Bangla"
+msgstr "bengalí"
+
+#: followthemoney/types/language.py
+msgid "Bosnian"
+msgstr "bosnio"
+
+#: followthemoney/types/language.py
+msgid "Bulgarian"
+msgstr "búlgaro"
+
+#: followthemoney/types/language.py
+msgid "Catalan"
+msgstr "catalán"
+
+#: followthemoney/types/language.py
+msgid "Czech"
+msgstr "checo"
+
+#: followthemoney/types/language.py
+msgid "Danish"
+msgstr "danés"
+
+#: followthemoney/types/language.py
+msgid "German"
+msgstr "alemán"
+
+#: followthemoney/types/language.py
+msgid "Greek"
+msgstr "griego"
+
+#: followthemoney/types/language.py
+msgid "English"
+msgstr "inglés"
+
+#: followthemoney/types/language.py
+msgid "Estonian"
+msgstr "estonio"
+
+#: followthemoney/types/language.py
+msgid "Persian"
+msgstr "persa"
+
+#: followthemoney/types/language.py
+msgid "Filipino"
+msgstr "filipino"
+
+#: followthemoney/types/language.py
+msgid "Finnish"
+msgstr "finés"
+
+#: followthemoney/types/language.py
+msgid "French"
+msgstr "francés"
+
+#: followthemoney/types/language.py
+msgid "Irish"
+msgstr "irlandés"
+
+#: followthemoney/types/language.py
+msgid "Hebrew"
+msgstr "hebreo"
+
+#: followthemoney/types/language.py
+msgid "Hindi"
+msgstr "hindi"
+
+#: followthemoney/types/language.py
+msgid "Croatian"
+msgstr "croata"
+
+#: followthemoney/types/language.py
+msgid "Hungarian"
+msgstr "húngaro"
+
+#: followthemoney/types/language.py
+msgid "Armenian"
+msgstr "armenio"
+
+#: followthemoney/types/language.py
+msgid "Indonesian"
+msgstr "indonesio"
+
+#: followthemoney/types/language.py
+msgid "Icelandic"
+msgstr "islandés"
+
+#: followthemoney/types/language.py
+msgid "Italian"
+msgstr "italiano"
+
+#: followthemoney/types/language.py
+msgid "Japanese"
+msgstr "japonés"
+
+#: followthemoney/types/language.py
+msgid "Kannada"
+msgstr "canarés"
+
+#: followthemoney/types/language.py
+msgid "Georgian"
+msgstr "georgiano"
+
+#: followthemoney/types/language.py
+msgid "Kazakh"
+msgstr "kazajo"
+
+#: followthemoney/types/language.py
+msgid "Khmer"
+msgstr "jemer"
+
+#: followthemoney/types/language.py
+msgid "Kyrgyz"
+msgstr "kirguís"
+
+#: followthemoney/types/language.py
+msgid "Korean"
+msgstr "coreano"
+
+#: followthemoney/types/language.py
+msgid "Lao"
+msgstr "lao"
+
+#: followthemoney/types/language.py
+msgid "Latvian"
+msgstr "letón"
+
+#: followthemoney/types/language.py
+msgid "Lithuanian"
+msgstr "lituano"
+
+#: followthemoney/types/language.py
+msgid "Luxembourgish"
+msgstr "luxemburgués"
+
+#: followthemoney/types/language.py
+msgid "Macedonian"
+msgstr "macedonio"
+
+#: followthemoney/types/language.py
+msgid "Maltese"
+msgstr "maltés"
+
+#: followthemoney/types/language.py
+msgid "Mongolian"
+msgstr "mongol"
+
+#: followthemoney/types/language.py
+msgid "Malay"
+msgstr "malayo"
+
+#: followthemoney/types/language.py
+msgid "Multiple languages"
+msgstr "varios idiomas"
+
+#: followthemoney/types/language.py
+msgid "Burmese"
+msgstr "birmano"
+
+#: followthemoney/types/language.py
+msgid "Nepali"
+msgstr "nepalí"
+
+#: followthemoney/types/language.py
+msgid "Dutch"
+msgstr "neerlandés"
+
+#: followthemoney/types/language.py
+msgid "Norwegian"
+msgstr "noruego"
+
+#: followthemoney/types/language.py
+msgid "Polish"
+msgstr "polaco"
+
+#: followthemoney/types/language.py
+msgid "Portuguese"
+msgstr "portugués"
+
+#: followthemoney/types/language.py
+msgid "Pashto"
+msgstr "pastún"
+
+#: followthemoney/types/language.py
+msgid "Romanian"
+msgstr "rumano"
+
+#: followthemoney/types/language.py
+msgid "Russian"
+msgstr "ruso"
+
+#: followthemoney/types/language.py
+msgid "Sinhala"
+msgstr "cingalés"
+
+#: followthemoney/types/language.py
+msgid "Slovak"
+msgstr "eslovaco"
+
+#: followthemoney/types/language.py
+msgid "Slovenian"
+msgstr "esloveno"
+
+#: followthemoney/types/language.py
+msgid "Spanish"
+msgstr "español"
+
+#: followthemoney/types/language.py
+msgid "Albanian"
+msgstr "albanés"
+
+#: followthemoney/types/language.py
+msgid "Serbian"
+msgstr "serbio"
+
+#: followthemoney/types/language.py
+msgid "Swahili"
+msgstr "suajili"
+
+#: followthemoney/types/language.py
+msgid "Swedish"
+msgstr "sueco"
+
+#: followthemoney/types/language.py
+msgid "Tamil"
+msgstr "tamil"
+
+#: followthemoney/types/language.py
+msgid "Telugu"
+msgstr "telugu"
+
+#: followthemoney/types/language.py
+msgid "Tajik"
+msgstr "tayiko"
+
+#: followthemoney/types/language.py
+msgid "Tagalog"
+msgstr "tagalo"
+
+#: followthemoney/types/language.py
+msgid "Thai"
+msgstr "tailandés"
+
+#: followthemoney/types/language.py
+msgid "Turkmen"
+msgstr "turcomano"
+
+#: followthemoney/types/language.py
+msgid "Turkish"
+msgstr "turco"
+
+#: followthemoney/types/language.py
+msgid "Ukrainian"
+msgstr "ucraniano"
+
+#: followthemoney/types/language.py
+msgid "Urdu"
+msgstr "urdu"
+
+#: followthemoney/types/language.py
+msgid "Uzbek"
+msgstr "uzbeko"
+
+#: followthemoney/types/language.py
+msgid "Vietnamese"
+msgstr "vietnamita"
+
+#: followthemoney/types/language.py
+msgid "Chinese"
+msgstr "chino"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-10 18:26+0100\n"
+"POT-Creation-Date: 2026-12-12 15:07+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -423,7 +423,7 @@ msgid "Bank Identifier Code"
 msgstr ""
 
 #. BankAccount.properties.bank.label
-#: followthemoney/schema/BankAccount.yaml followthemoney/types/topic.py:64
+#: followthemoney/schema/BankAccount.yaml followthemoney/types/topic.py:62
 msgid "Bank"
 msgstr ""
 
@@ -1048,7 +1048,7 @@ msgstr ""
 #. Contract.properties.language.label
 #. Document.properties.language.label
 #: followthemoney/schema/Contract.yaml followthemoney/schema/Document.yaml
-#: followthemoney/types/language.py:23
+#: followthemoney/types/language.py:100
 msgid "Language"
 msgstr ""
 
@@ -2230,7 +2230,7 @@ msgstr ""
 #. Thing.properties.country.label
 #: followthemoney/schema/Identification.yaml followthemoney/schema/Risk.yaml
 #: followthemoney/schema/Sanction.yaml followthemoney/schema/TaxRoll.yaml
-#: followthemoney/schema/Thing.yaml followthemoney/types/country.py:27
+#: followthemoney/schema/Thing.yaml followthemoney/types/country.py:26
 msgid "Country"
 msgstr ""
 
@@ -3319,7 +3319,7 @@ msgstr ""
 #. Passport.properties.gender.label
 #. Person.properties.gender.label
 #: followthemoney/schema/Passport.yaml followthemoney/schema/Person.yaml
-#: followthemoney/types/gender.py:43
+#: followthemoney/types/gender.py:41
 msgid "Gender"
 msgstr ""
 
@@ -3569,7 +3569,7 @@ msgid "Physical appearance"
 msgstr ""
 
 #. Person.properties.religion.label
-#: followthemoney/schema/Person.yaml followthemoney/types/topic.py:90
+#: followthemoney/schema/Person.yaml followthemoney/types/topic.py:88
 msgid "Religion"
 msgstr ""
 
@@ -3898,7 +3898,7 @@ msgstr ""
 #. Risk.properties.topics.label
 #. Thing.properties.topics.label
 #: followthemoney/schema/Risk.yaml followthemoney/schema/Thing.yaml
-#: followthemoney/types/topic.py:24
+#: followthemoney/types/topic.py:22
 msgid "Topics"
 msgstr ""
 
@@ -4681,7 +4681,7 @@ msgstr ""
 msgid "Checksums"
 msgstr ""
 
-#: followthemoney/types/country.py:28
+#: followthemoney/types/country.py:27
 msgid "Countries"
 msgstr ""
 
@@ -4706,19 +4706,19 @@ msgstr ""
 msgid "Self-relationship (%s): %s"
 msgstr ""
 
-#: followthemoney/types/gender.py:44
+#: followthemoney/types/gender.py:42
 msgid "Genders"
 msgstr ""
 
-#: followthemoney/types/gender.py:50
+#: followthemoney/types/gender.py:48
 msgid "male"
 msgstr ""
 
-#: followthemoney/types/gender.py:51
+#: followthemoney/types/gender.py:49
 msgid "female"
 msgstr ""
 
-#: followthemoney/types/gender.py:52
+#: followthemoney/types/gender.py:50
 msgid "other"
 msgstr ""
 
@@ -4742,20 +4742,304 @@ msgstr ""
 msgid "Nested data"
 msgstr ""
 
-#: followthemoney/types/language.py:24
-msgid "Languages"
+#: followthemoney/types/language.py:15
+msgid "Afrikaans"
 msgstr ""
 
-#: followthemoney/types/language.py:110
+#: followthemoney/types/language.py:16
+msgid "Amharic"
+msgstr ""
+
+#: followthemoney/types/language.py:17
 msgid "Arabic"
 msgstr ""
 
-#: followthemoney/types/language.py:111
+#: followthemoney/types/language.py:18
+msgid "Azerbaijani"
+msgstr ""
+
+#: followthemoney/types/language.py:19
+msgid "Belarusian"
+msgstr ""
+
+#: followthemoney/types/language.py:20
+msgid "Bangla"
+msgstr ""
+
+#: followthemoney/types/language.py:21
+msgid "Bosnian"
+msgstr ""
+
+#: followthemoney/types/language.py:22
+msgid "Bulgarian"
+msgstr ""
+
+#: followthemoney/types/language.py:23
+msgid "Catalan"
+msgstr ""
+
+#: followthemoney/types/language.py:24
+msgid "Czech"
+msgstr ""
+
+#: followthemoney/types/language.py:25
+msgid "Montenegrin"
+msgstr ""
+
+#: followthemoney/types/language.py:26
+msgid "Danish"
+msgstr ""
+
+#: followthemoney/types/language.py:27
+msgid "German"
+msgstr ""
+
+#: followthemoney/types/language.py:28
+msgid "Greek"
+msgstr ""
+
+#: followthemoney/types/language.py:29
+msgid "English"
+msgstr ""
+
+#: followthemoney/types/language.py:30
+msgid "Estonian"
+msgstr ""
+
+#: followthemoney/types/language.py:31
+msgid "Persian"
+msgstr ""
+
+#: followthemoney/types/language.py:32
+msgid "Filipino"
+msgstr ""
+
+#: followthemoney/types/language.py:33
+msgid "Finnish"
+msgstr ""
+
+#: followthemoney/types/language.py:34
+msgid "French"
+msgstr ""
+
+#: followthemoney/types/language.py:35
+msgid "Irish"
+msgstr ""
+
+#: followthemoney/types/language.py:36
+msgid "Hebrew"
+msgstr ""
+
+#: followthemoney/types/language.py:37
+msgid "Hindi"
+msgstr ""
+
+#: followthemoney/types/language.py:38
+msgid "Croatian"
+msgstr ""
+
+#: followthemoney/types/language.py:39
+msgid "Hungarian"
+msgstr ""
+
+#: followthemoney/types/language.py:40
+msgid "Armenian"
+msgstr ""
+
+#: followthemoney/types/language.py:41
+msgid "Indonesian"
+msgstr ""
+
+#: followthemoney/types/language.py:42
+msgid "Icelandic"
+msgstr ""
+
+#: followthemoney/types/language.py:43
+msgid "Italian"
+msgstr ""
+
+#: followthemoney/types/language.py:44
+msgid "Japanese"
+msgstr ""
+
+#: followthemoney/types/language.py:45
+msgid "Kannada"
+msgstr ""
+
+#: followthemoney/types/language.py:46
+msgid "Georgian"
+msgstr ""
+
+#: followthemoney/types/language.py:47
+msgid "Kazakh"
+msgstr ""
+
+#: followthemoney/types/language.py:48
+msgid "Khmer"
+msgstr ""
+
+#: followthemoney/types/language.py:49
+msgid "Kyrgyz"
+msgstr ""
+
+#: followthemoney/types/language.py:50
+msgid "Korean"
+msgstr ""
+
+#: followthemoney/types/language.py:51
+msgid "Lao"
+msgstr ""
+
+#: followthemoney/types/language.py:52
+msgid "Latvian"
+msgstr ""
+
+#: followthemoney/types/language.py:53
+msgid "Lithuanian"
+msgstr ""
+
+#: followthemoney/types/language.py:54
+msgid "Luxembourgish"
+msgstr ""
+
+#: followthemoney/types/language.py:55
+msgid "Macedonian"
+msgstr ""
+
+#: followthemoney/types/language.py:56
+msgid "Maltese"
+msgstr ""
+
+#: followthemoney/types/language.py:57
+msgid "Mongolian"
+msgstr ""
+
+#: followthemoney/types/language.py:58
+msgid "Malay"
+msgstr ""
+
+#: followthemoney/types/language.py:59
+msgid "Multiple languages"
+msgstr ""
+
+#: followthemoney/types/language.py:60
+msgid "Burmese"
+msgstr ""
+
+#: followthemoney/types/language.py:61
+msgid "Nepali"
+msgstr ""
+
+#: followthemoney/types/language.py:62
+msgid "Dutch"
+msgstr ""
+
+#: followthemoney/types/language.py:63
 msgid "Norwegian"
 msgstr ""
 
-#: followthemoney/types/language.py:112
-msgid "Montenegrin"
+#: followthemoney/types/language.py:64
+msgid "Polish"
+msgstr ""
+
+#: followthemoney/types/language.py:65
+msgid "Portuguese"
+msgstr ""
+
+#: followthemoney/types/language.py:66
+msgid "Pashto"
+msgstr ""
+
+#: followthemoney/types/language.py:67
+msgid "Romanian"
+msgstr ""
+
+#: followthemoney/types/language.py:68
+msgid "Russian"
+msgstr ""
+
+#: followthemoney/types/language.py:69
+msgid "Sinhala"
+msgstr ""
+
+#: followthemoney/types/language.py:70
+msgid "Slovak"
+msgstr ""
+
+#: followthemoney/types/language.py:71
+msgid "Slovenian"
+msgstr ""
+
+#: followthemoney/types/language.py:72
+msgid "Spanish"
+msgstr ""
+
+#: followthemoney/types/language.py:73
+msgid "Albanian"
+msgstr ""
+
+#: followthemoney/types/language.py:74
+msgid "Serbian"
+msgstr ""
+
+#: followthemoney/types/language.py:75
+msgid "Swahili"
+msgstr ""
+
+#: followthemoney/types/language.py:76
+msgid "Swedish"
+msgstr ""
+
+#: followthemoney/types/language.py:77
+msgid "Tamil"
+msgstr ""
+
+#: followthemoney/types/language.py:78
+msgid "Telugu"
+msgstr ""
+
+#: followthemoney/types/language.py:79
+msgid "Tajik"
+msgstr ""
+
+#: followthemoney/types/language.py:80
+msgid "Tagalog"
+msgstr ""
+
+#: followthemoney/types/language.py:81
+msgid "Thai"
+msgstr ""
+
+#: followthemoney/types/language.py:82
+msgid "Turkmen"
+msgstr ""
+
+#: followthemoney/types/language.py:83
+msgid "Turkish"
+msgstr ""
+
+#: followthemoney/types/language.py:84
+msgid "Ukrainian"
+msgstr ""
+
+#: followthemoney/types/language.py:85
+msgid "Urdu"
+msgstr ""
+
+#: followthemoney/types/language.py:86
+msgid "Uzbek"
+msgstr ""
+
+#: followthemoney/types/language.py:87
+msgid "Vietnamese"
+msgstr ""
+
+#: followthemoney/types/language.py:88
+msgid "Chinese"
+msgstr ""
+
+#: followthemoney/types/language.py:101
+msgid "Languages"
 msgstr ""
 
 #: followthemoney/types/mimetype.py:23
@@ -4798,303 +5082,303 @@ msgstr ""
 msgid "HTMLs"
 msgstr ""
 
-#: followthemoney/types/topic.py:23
+#: followthemoney/types/topic.py:21
 msgid "Topic"
 msgstr ""
 
-#: followthemoney/types/topic.py:29
+#: followthemoney/types/topic.py:27
 msgid "Crime"
 msgstr ""
 
-#: followthemoney/types/topic.py:30
+#: followthemoney/types/topic.py:28
 msgid "Fraud"
 msgstr ""
 
-#: followthemoney/types/topic.py:31
+#: followthemoney/types/topic.py:29
 msgid "Cybercrime"
 msgstr ""
 
-#: followthemoney/types/topic.py:32
+#: followthemoney/types/topic.py:30
 msgid "Financial crime"
 msgstr ""
 
-#: followthemoney/types/topic.py:33
+#: followthemoney/types/topic.py:31
 msgid "Environmental violations"
 msgstr ""
 
-#: followthemoney/types/topic.py:34
+#: followthemoney/types/topic.py:32
 msgid "Theft"
 msgstr ""
 
-#: followthemoney/types/topic.py:35
+#: followthemoney/types/topic.py:33
 msgid "War crimes"
 msgstr ""
 
-#: followthemoney/types/topic.py:36
+#: followthemoney/types/topic.py:34
 msgid "Criminal leadership"
 msgstr ""
 
-#: followthemoney/types/topic.py:37
+#: followthemoney/types/topic.py:35
 msgid "Terrorism"
 msgstr ""
 
-#: followthemoney/types/topic.py:38
+#: followthemoney/types/topic.py:36
 msgid "Trafficking"
 msgstr ""
 
-#: followthemoney/types/topic.py:39
+#: followthemoney/types/topic.py:37
 msgid "Drug trafficking"
 msgstr ""
 
-#: followthemoney/types/topic.py:40
+#: followthemoney/types/topic.py:38
 msgid "Human trafficking"
 msgstr ""
 
-#: followthemoney/types/topic.py:41
+#: followthemoney/types/topic.py:39
 msgid "Forced labor"
 msgstr ""
 
-#: followthemoney/types/topic.py:42
+#: followthemoney/types/topic.py:40
 msgid "Frozen asset"
 msgstr ""
 
-#: followthemoney/types/topic.py:43
+#: followthemoney/types/topic.py:41
 msgid "Wanted"
 msgstr ""
 
-#: followthemoney/types/topic.py:44
+#: followthemoney/types/topic.py:42
 msgid "Offshore"
 msgstr ""
 
-#: followthemoney/types/topic.py:45
+#: followthemoney/types/topic.py:43
 msgid "Shell company"
 msgstr ""
 
-#: followthemoney/types/topic.py:46
+#: followthemoney/types/topic.py:44
 msgid "Public listed company"
 msgstr ""
 
-#: followthemoney/types/topic.py:47
+#: followthemoney/types/topic.py:45
 msgid "Disqualified"
 msgstr ""
 
-#: followthemoney/types/topic.py:48
+#: followthemoney/types/topic.py:46
 msgid "Clone of real entity"
 msgstr ""
 
-#: followthemoney/types/topic.py:49
+#: followthemoney/types/topic.py:47
 msgid "Government"
 msgstr ""
 
-#: followthemoney/types/topic.py:50
+#: followthemoney/types/topic.py:48
 msgid "National government"
 msgstr ""
 
-#: followthemoney/types/topic.py:51
+#: followthemoney/types/topic.py:49
 msgid "State government"
 msgstr ""
 
-#: followthemoney/types/topic.py:52
+#: followthemoney/types/topic.py:50
 msgid "Municipal government"
 msgstr ""
 
-#: followthemoney/types/topic.py:53
+#: followthemoney/types/topic.py:51
 msgid "State-owned enterprise"
 msgstr ""
 
-#: followthemoney/types/topic.py:54
+#: followthemoney/types/topic.py:52
 msgid "Intergovernmental organization"
 msgstr ""
 
-#: followthemoney/types/topic.py:55
+#: followthemoney/types/topic.py:53
 msgid "Head of government or state"
 msgstr ""
 
-#: followthemoney/types/topic.py:56
+#: followthemoney/types/topic.py:54
 msgid "Civil service"
 msgstr ""
 
-#: followthemoney/types/topic.py:57
+#: followthemoney/types/topic.py:55
 msgid "Executive branch of government"
 msgstr ""
 
-#: followthemoney/types/topic.py:58
+#: followthemoney/types/topic.py:56
 msgid "Legislative branch of government"
 msgstr ""
 
-#: followthemoney/types/topic.py:59
+#: followthemoney/types/topic.py:57
 msgid "Judicial branch of government"
 msgstr ""
 
-#: followthemoney/types/topic.py:60
+#: followthemoney/types/topic.py:58
 msgid "Security services"
 msgstr ""
 
-#: followthemoney/types/topic.py:61
+#: followthemoney/types/topic.py:59
 msgid "Central banking and financial integrity"
 msgstr ""
 
-#: followthemoney/types/topic.py:62
+#: followthemoney/types/topic.py:60
 msgid "Religious leadership"
 msgstr ""
 
-#: followthemoney/types/topic.py:63
+#: followthemoney/types/topic.py:61
 msgid "Financial services"
 msgstr ""
 
-#: followthemoney/types/topic.py:65
+#: followthemoney/types/topic.py:63
 msgid "Fund"
 msgstr ""
 
-#: followthemoney/types/topic.py:66
+#: followthemoney/types/topic.py:64
 msgid "Financial advisor"
 msgstr ""
 
-#: followthemoney/types/topic.py:67
+#: followthemoney/types/topic.py:65
 msgid "Maritime detention"
 msgstr ""
 
-#: followthemoney/types/topic.py:68
+#: followthemoney/types/topic.py:66
 msgid "Shadow fleet"
 msgstr ""
 
-#: followthemoney/types/topic.py:69
+#: followthemoney/types/topic.py:67
 msgid "Ship-to-ship transfer"
 msgstr ""
 
-#: followthemoney/types/topic.py:70
+#: followthemoney/types/topic.py:68
 msgid "Regulator action"
 msgstr ""
 
-#: followthemoney/types/topic.py:71
+#: followthemoney/types/topic.py:69
 msgid "Regulator warning"
 msgstr ""
 
-#: followthemoney/types/topic.py:72
+#: followthemoney/types/topic.py:70
 msgid "PEP"
 msgstr ""
 
-#: followthemoney/types/topic.py:73
+#: followthemoney/types/topic.py:71
 msgid "Former PEP"
 msgstr ""
 
-#: followthemoney/types/topic.py:74
+#: followthemoney/types/topic.py:72
 msgid "International PEP"
 msgstr ""
 
-#: followthemoney/types/topic.py:75
+#: followthemoney/types/topic.py:73
 msgid "National PEP"
 msgstr ""
 
-#: followthemoney/types/topic.py:76
+#: followthemoney/types/topic.py:74
 msgid "Politician"
 msgstr ""
 
-#: followthemoney/types/topic.py:77
+#: followthemoney/types/topic.py:75
 msgid "Close Associate"
 msgstr ""
 
-#: followthemoney/types/topic.py:78
+#: followthemoney/types/topic.py:76
 msgid "Judge"
 msgstr ""
 
-#: followthemoney/types/topic.py:79
+#: followthemoney/types/topic.py:77
 msgid "Civil servant"
 msgstr ""
 
-#: followthemoney/types/topic.py:80
+#: followthemoney/types/topic.py:78
 msgid "Diplomat"
 msgstr ""
 
-#: followthemoney/types/topic.py:81
+#: followthemoney/types/topic.py:79
 msgid "Lawyer"
 msgstr ""
 
-#: followthemoney/types/topic.py:82
+#: followthemoney/types/topic.py:80
 msgid "Accountant"
 msgstr ""
 
-#: followthemoney/types/topic.py:83
+#: followthemoney/types/topic.py:81
 msgid "Spy"
 msgstr ""
 
-#: followthemoney/types/topic.py:84
+#: followthemoney/types/topic.py:82
 msgid "Oligarch"
 msgstr ""
 
-#: followthemoney/types/topic.py:85
+#: followthemoney/types/topic.py:83
 msgid "Journalist"
 msgstr ""
 
-#: followthemoney/types/topic.py:86
+#: followthemoney/types/topic.py:84
 msgid "Activist"
 msgstr ""
 
-#: followthemoney/types/topic.py:87
+#: followthemoney/types/topic.py:85
 msgid "Lobbyist"
 msgstr ""
 
-#: followthemoney/types/topic.py:88
+#: followthemoney/types/topic.py:86
 msgid "Political party"
 msgstr ""
 
-#: followthemoney/types/topic.py:89
+#: followthemoney/types/topic.py:87
 msgid "Union"
 msgstr ""
 
-#: followthemoney/types/topic.py:91
+#: followthemoney/types/topic.py:89
 msgid "Military"
 msgstr ""
 
-#: followthemoney/types/topic.py:92
+#: followthemoney/types/topic.py:90
 msgid "Sanctioned"
 msgstr ""
 
-#: followthemoney/types/topic.py:93
+#: followthemoney/types/topic.py:91
 msgid "Sanction-linked"
 msgstr ""
 
-#: followthemoney/types/topic.py:94
+#: followthemoney/types/topic.py:92
 msgid "Sanction ownership or control"
 msgstr ""
 
-#: followthemoney/types/topic.py:95
+#: followthemoney/types/topic.py:93
 msgid "Counter-sanctioned"
 msgstr ""
 
-#: followthemoney/types/topic.py:96
+#: followthemoney/types/topic.py:94
 msgid "Export controlled"
 msgstr ""
 
-#: followthemoney/types/topic.py:97
+#: followthemoney/types/topic.py:95
 msgid "Export control-linked"
 msgstr ""
 
-#: followthemoney/types/topic.py:99
+#: followthemoney/types/topic.py:97
 msgid "Export control affiliate"
 msgstr ""
 
-#: followthemoney/types/topic.py:100
+#: followthemoney/types/topic.py:98
 msgid "Trade risk"
 msgstr ""
 
-#: followthemoney/types/topic.py:101
+#: followthemoney/types/topic.py:99
 msgid "Investment risk"
 msgstr ""
 
-#: followthemoney/types/topic.py:102
+#: followthemoney/types/topic.py:100
 msgid "Investment ban"
 msgstr ""
 
-#: followthemoney/types/topic.py:103
+#: followthemoney/types/topic.py:101
 msgid "High-risk area"
 msgstr ""
 
-#: followthemoney/types/topic.py:104
+#: followthemoney/types/topic.py:102
 msgid "Debarred"
 msgstr ""
 
-#: followthemoney/types/topic.py:105
+#: followthemoney/types/topic.py:103
 msgid "Person of interest"
 msgstr ""
 

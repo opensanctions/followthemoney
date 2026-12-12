@@ -10,7 +10,6 @@ from hashlib import sha1
 from threading import local
 from typing import Any, TypeVar, cast
 
-from babel import Locale
 from banal import ensure_list
 from normality import predict_encoding, stringify
 from normality.cleaning import remove_unsafe_chars
@@ -35,7 +34,7 @@ log = logging.getLogger(__name__)
 
 def gettext(*args: str | None, **kwargs: dict[str, str]) -> str:
     if not hasattr(state, "translation"):
-        set_model_locale(Locale.parse(DEFAULT_LOCALE))
+        set_model_locale(DEFAULT_LOCALE)
     return cast(str, state.translation.gettext(*args, **kwargs))
 
 
@@ -48,17 +47,24 @@ def const(text: str) -> str:
     return sys.intern(text.strip())
 
 
-def set_model_locale(locale: Locale) -> None:
-    state.locale = locale
+def set_model_locale(locale: str) -> None:
+    """Set the locale used for schema and type labels in the current thread.
+
+    Args:
+        locale: A POSIX-style locale identifier, such as `de` or `pt_BR`.
+    """
+    # str() keeps callers that still pass a babel Locale working:
+    state.locale = str(locale)
     state.translation = translation(
-        "followthemoney", i18n_path, [str(locale)], fallback=True
+        "followthemoney", i18n_path, [state.locale], fallback=True
     )
 
 
-def get_locale() -> Locale:
+def get_locale() -> str:
+    """Return the locale identifier set for the current thread."""
     if not hasattr(state, "locale"):
-        return Locale.parse(DEFAULT_LOCALE)
-    return Locale.parse(state.locale)
+        return DEFAULT_LOCALE
+    return cast(str, state.locale)
 
 
 def _clean_text(text: str) -> str | None:

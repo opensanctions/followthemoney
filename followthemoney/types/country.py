@@ -1,7 +1,6 @@
 from collections.abc import Callable, Sequence
 from typing import TYPE_CHECKING
 
-from babel.core import Locale
 from rigour.territories import (
     get_ftm_countries,
     get_territory,
@@ -29,7 +28,7 @@ class CountryType(EnumType):
     matchable = True
     max_length = 16
 
-    def _locale_names(self, locale: Locale) -> EnumValues:
+    def _locale_names(self, locale: str) -> EnumValues:
         return {t.code: t.name for t in get_ftm_countries()}
 
     def compare(self, left: str, right: str) -> float:

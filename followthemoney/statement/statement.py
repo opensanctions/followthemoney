@@ -1,15 +1,17 @@
 import hashlib
 import warnings
 from collections.abc import Generator
-from typing import Any, Self, TypedDict, TypeGuard, cast
+from typing import TYPE_CHECKING, Any, Self, TypedDict, TypeGuard, cast
 
 from rigour.boolean import bool_text
 from rigour.time import datetime_iso, iso_datetime
-from sqlalchemy.engine import Row
 
 from followthemoney.proxy import EntityProxy
 from followthemoney.statement.util import BASE_ID, NON_LANG_TYPE_NAMES, get_prop_type
 from followthemoney.util import HASH_ENCODING
+
+if TYPE_CHECKING:
+    from sqlalchemy.engine import Row
 
 UNSET = object()
 
@@ -307,7 +309,7 @@ class Statement:
         )
 
     @classmethod
-    def from_db_row(cls, row: Row[Any]) -> Self:
+    def from_db_row(cls, row: "Row[Any]") -> Self:
         return cls(
             id=row.id,
             canonical_id=row.canonical_id,

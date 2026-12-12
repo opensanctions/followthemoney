@@ -1,8 +1,5 @@
-
-all: dev clean test typecheck dists release
-
 dev:
-	pip install -q ".[dev]"
+	pip install -q -e ".[dev]"
 
 test:
 	pytest --cov=followthemoney --cov-report html --cov-report term
@@ -12,12 +9,6 @@ lint:
 
 typecheck:
 	mypy --strict followthemoney/
-
-dist:
-	python setup.py sdist bdist_wheel
-
-release: clean dist
-	twine upload dist/*
 
 docker:
 	docker build -t opensanctions/followthemoney .

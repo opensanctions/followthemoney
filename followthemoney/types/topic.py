@@ -1,7 +1,5 @@
 from typing import ClassVar
 
-from babel.core import Locale
-
 from followthemoney.types.common import EnumType, EnumValues, PropertyTypeToDict
 from followthemoney.util import defer as _
 from followthemoney.util import gettext
@@ -140,7 +138,7 @@ class TopicType(EnumType):
     }
     """A set of topics that imply a counterparty risk in business dealings."""
 
-    def _locale_names(self, locale: Locale) -> EnumValues:
+    def _locale_names(self, locale: str) -> EnumValues:
         return {k: gettext(v) for (k, v) in self._TOPICS.items()}
 
     def to_dict(self) -> PropertyTypeToDict:
