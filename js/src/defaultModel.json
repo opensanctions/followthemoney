@@ -8583,7 +8583,7 @@
       "plural": "Numbers"
     },
     "phone": {
-      "description": "A phone number in E.164 format, i.e. one that always carries an\ninternational dialing prefix (e.g. `+38760183628`).\n\nSource data often gives numbers in national format, without that prefix. Pass\nthe country the number is dialed in as the `format` hint to have the prefix\napplied, e.g. `entity.add(\"phone\", \"017623423980\", format=\"de\")`. A number\nthat is neither in international format nor accompanied by a hint is rejected.",
+      "description": "A phone number in E.164 format, i.e. one that always carries an\ninternational dialing prefix (e.g. `+38761123456`).\n\nSource data often gives numbers in national format, without that prefix. Pass\nthe country the number is dialed in as the `format` hint to have the prefix\napplied, e.g. `entity.add(\"phone\", \"017623423980\", format=\"de\")`. A number\nthat is neither in international format nor accompanied by a hint is rejected.",
       "group": "phones",
       "label": "Phone number",
       "matchable": true,

@@ -54,7 +54,7 @@ def _parse_valid(number: str, region: str | None) -> PhoneNumber | None:
 
 class PhoneType(PropertyType):
     """A phone number in E.164 format, i.e. one that always carries an
-    international dialing prefix (e.g. `+38760183628`).
+    international dialing prefix (e.g. `+38761123456`).
 
     Source data often gives numbers in national format, without that prefix. Pass
     the country the number is dialed in as the `format` hint to have the prefix
