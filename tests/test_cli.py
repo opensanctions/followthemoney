@@ -259,6 +259,17 @@ def test_map(cli_runner: CliRunner, tmp_path: Path) -> None:
     assert schemas == {"Person", "Company", "Directorship"}
 
 
+def test_map_without_queries(cli_runner: CliRunner, tmp_path: Path) -> None:
+    # The dataset name is missing: the query sits at the top level.
+    query = LINKS_MAPPING["test_links"]["queries"][0]
+    mapping_path = tmp_path / "mapping.yml"
+    mapping_path.write_text(yaml.dump({"query": query}))
+    for command in ("map", "map-csv"):
+        result = cli_runner.invoke(cli, [command, str(mapping_path)], input="")
+        assert result.exit_code == 1, result.output
+        assert "No queries found in the mapping file" in result.output
+
+
 # --- Exports ---
 
 
