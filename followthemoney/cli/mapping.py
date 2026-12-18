@@ -2,7 +2,7 @@ import sys
 from collections.abc import Generator
 from contextlib import contextmanager
 from pathlib import Path
-from typing import TextIO
+from typing import Any, TextIO
 
 import click
 from banal import keys_values
@@ -30,6 +30,24 @@ def input_file(path: Path) -> Generator[TextIO, None, None]:
         yield fh
 
 
+def mapping_queries(config: Any, dataset: str | None) -> list[tuple[str, Any]]:
+    """Pair each query in a mapping file with the dataset name it runs under.
+
+    A file without any queries would silently emit nothing, which usually means
+    it is mis-structured (e.g. the dataset name is missing), so fail instead."""
+    queries: list[tuple[str, Any]] = []
+    for config_dataset, meta in config.items():
+        ds = dataset or config_dataset
+        for query in keys_values(meta, "queries", "query"):
+            queries.append((ds, query))
+    if len(queries) == 0:
+        raise click.ClickException(
+            "No queries found in the mapping file. Each top-level key names a "
+            "dataset, with its queries under 'queries' (or 'query')."
+        )
+    return queries
+
+
 @cli.command("map", help="Execute a mapping file and emit objects")
 @click.option("-o", "--outfile", type=OutPath, default="-")
 @click.option("-d", "--dataset", type=str, default=None, help="Dataset name")
@@ -45,18 +63,15 @@ def run_mapping(
 ) -> None:
     config = load_mapping_file(mapping_yaml)
     try:
+        queries = mapping_queries(config, dataset)
         with path_writer(outfile) as outfh:
-            for config_dataset, meta in config.items():
-                ds = dataset or config_dataset
+            for ds, mapping in queries:
                 ns = Namespace(ds)
-                for mapping in keys_values(meta, "queries", "query"):
-                    entities = model.map_entities(
-                        mapping, key_prefix=ds, dataset=ds
-                    )
-                    for entity in entities:
-                        if sign:
-                            entity = ns.apply(entity)
-                        write_entity(outfh, entity)
+                entities = model.map_entities(mapping, key_prefix=ds, dataset=ds)
+                for entity in entities:
+                    if sign:
+                        entity = ns.apply(entity)
+                    write_entity(outfh, entity)
     except BrokenPipeError:
         raise click.Abort()
     except Exception as exc:  # noqa: BLE001
@@ -76,15 +91,13 @@ def stream_mapping(
 ) -> None:
     queries: list[tuple[str, QueryMapping, CSVSource]] = []
     config = load_mapping_file(mapping_yaml)
-    for config_dataset, meta in config.items():
-        ds = dataset or config_dataset
-        for data in keys_values(meta, "queries", "query"):
-            data.pop("database", None)
-            data["csv_url"] = "/dev/null"
-            query = model.make_mapping(data, key_prefix=ds, dataset=ds)
-            source = query.source
-            assert isinstance(source, CSVSource)
-            queries.append((ds, query, source))
+    for ds, data in mapping_queries(config, dataset):
+        data.pop("database", None)
+        data["csv_url"] = "/dev/null"
+        query = model.make_mapping(data, key_prefix=ds, dataset=ds)
+        source = query.source
+        assert isinstance(source, CSVSource)
+        queries.append((ds, query, source))
 
     try:
         with path_writer(outfile) as outfh, input_file(infile) as fh:
